@@ -67,7 +67,7 @@ export function OrderVerificationSuccess({
     product.productType === "pro"
       ? product.kit === "pro_classic"
         ? "Bottle + straw SOVT training with guided bubble massage setup."
-        : "Straws, resistance caps and a water cup for guided SOVT training."
+        : "Straws, resistance caps and a water bottle for guided SOVT training."
       : product.productType === "core"
         ? "Straws and resistance caps for guided SOVT training, no water needed."
         : "Lightweight, portable SOVT training wherever you are.";

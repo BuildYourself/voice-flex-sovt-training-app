@@ -5,7 +5,7 @@ import type { TrainingDemoStep } from "@/lib/training-sessions";
 /**
  * The exercise library. Each exercise is written once and gets its tool
  * wording from the buyer's kit (see lib/kits.ts), so a Core buyer reads
- * "Metal straw + grey cap" and a GO buyer reads "Voice Flex GO".
+ * "Steel straw + grey cap" and a GO buyer reads "Voice Flex GO".
  *
  * Skill areas feed the Training Balance bars on the milestones page.
  */
@@ -40,14 +40,14 @@ export interface ExerciseDefinition {
 function waterDemo(kit: KitProfile): TrainingDemoStep[] | undefined {
   if (!kit.hasWater) return undefined;
   // The original drawings show the straw set's bottle and yellow straw. The
-  // caps set gets its own water cup drawing.
+  // caps set gets its own water bottle drawing.
   const withImages = kit.kit === "pro_classic";
   return [
     {
       title: "Step 1",
       subtitle: "Set up",
       imageSrc: withImages ? "/images/session/easy-bubbles-step-1.png" : `${IMG}/water-cup.webp`,
-      bullets: [kit.kit === "pro" ? "Fill the water cup about halfway" : "Fill a glass or bottle about halfway", "Straw about 2 cm under the water", "Sit tall, shoulders relaxed"],
+      bullets: ["Fill the water bottle about halfway", "Straw about 2 cm under the water", "Sit tall, shoulders relaxed"],
     },
     {
       title: "Step 2",
@@ -115,9 +115,9 @@ function shapeStep(pattern: string, bullets: string[]): TrainingDemoStep {
 function sealStep(kit: KitProfile): TrainingDemoStep {
   return {
     title: "Step 3",
-    subtitle: "Check your seal",
+    subtitle: "Seal test",
     imageSrc: `${IMG}/${kit.kit === "go" ? "seal-check-go" : "seal-check-straw"}.webp`,
-    bullets: ["Pinch your nose while you hum", "Sound stays the same = good seal", "Soft to medium volume"],
+    bullets: ["Seal test: pinch your nose while you hum", "Sound stays the same = good seal", "Soft to medium volume"],
   };
 }
 

@@ -36,7 +36,7 @@ export const exerciseLibrary: ExerciseDefinition[] = [
   {
     id: "easy-bubbles",
     title: "Easy Bubbles",
-    defaultTool: "Yellow 10mm Straw + Water Cup",
+    defaultTool: "Yellow 10mm Straw + Water Bottle",
     instructions:
       "Place the yellow 10mm straw into the water. Seal your lips gently around the straw. Blow softly and create small, steady bubbles. Keep your shoulders, jaw, tongue, and throat relaxed.",
     requiresPianoDefault: false,
@@ -48,7 +48,7 @@ export const exerciseLibrary: ExerciseDefinition[] = [
         title: "Step 1 - Set up",
         text: "Fill the bottle to about 40%. Keep the straw tip 1-2 cm above the bottom.",
         image: "/images/session/easy-bubbles-step-1.png",
-        points: ["Fill cup halfway", "Place straw 1-2 cm below the water", "Sit tall, relax shoulders"]
+        points: ["Fill bottle halfway", "Place straw 1-2 cm below the water", "Sit tall, relax shoulders"]
       },
       {
         id: "step-2",
@@ -71,7 +71,7 @@ export const exerciseLibrary: ExerciseDefinition[] = [
   {
     id: "soft-mmm",
     title: "Soft \"mmm\"",
-    defaultTool: "Yellow 10mm Straw + Water Cup",
+    defaultTool: "Yellow 10mm Straw + Water Bottle",
     instructions:
       "Keep the yellow 10mm straw in the water. Start with small, steady bubbles, then add a soft \"mmm\" sound through the straw. Keep everything gentle and relaxed.",
     requiresPianoDefault: false,
@@ -83,7 +83,7 @@ export const exerciseLibrary: ExerciseDefinition[] = [
         title: "Step 1 - Set up",
         text: "Fill the bottle to about 40%. Keep the straw tip 1-2 cm above the bottom.",
         image: "/images/session/easy-bubbles-step-1.png",
-        points: ["Fill cup halfway", "Place straw 1-2 cm below the water", "Sit tall, relax shoulders"]
+        points: ["Fill bottle halfway", "Place straw 1-2 cm below the water", "Sit tall, relax shoulders"]
       },
       {
         id: "step-2",
@@ -106,9 +106,9 @@ export const exerciseLibrary: ExerciseDefinition[] = [
   {
     id: "siren",
     title: "Siren",
-    defaultTool: "Metal 3mm Straw",
+    defaultTool: "Steel 3mm Straw",
     instructions:
-      "Switch to the thinner 3mm metal straw. Perform wide, controlled sirens through your vocal range, from your lowest comfortable note to your highest comfortable note and back. Focus on smooth transitions between registers.",
+      "Switch to the thinner 3mm steel straw. Perform wide, controlled sirens through your vocal range, from your lowest comfortable note to your highest comfortable note and back. Focus on smooth transitions between registers.",
     requiresPianoDefault: false,
     demoMode: "audio-demo",
     demoAudioUrl: sirenDemo,
@@ -118,7 +118,7 @@ export const exerciseLibrary: ExerciseDefinition[] = [
   {
     id: "waves",
     title: "Waves",
-    defaultTool: "Metal 3mm Straw",
+    defaultTool: "Steel 3mm Straw",
     instructions: "Move smoothly through your comfortable range in wave-like patterns. Keep tone connected and airflow steady.",
     requiresPianoDefault: false,
     demoMode: "audio-demo",
@@ -129,7 +129,7 @@ export const exerciseLibrary: ExerciseDefinition[] = [
   {
     id: "five-notes",
     title: "5 Notes",
-    defaultTool: "Metal 3mm Straw",
+    defaultTool: "Steel 3mm Straw",
     instructions:
       "Sing five neighboring notes through the straw. Example: C-D-E-F-G, then G-F-E-D-C. Keep every note clean and even. Repeat from slightly different starting pitches.",
     requiresPianoDefault: true,
@@ -142,7 +142,7 @@ export const exerciseLibrary: ExerciseDefinition[] = [
   {
     id: "arpeggio",
     title: "Arpeggio",
-    defaultTool: "Metal 3mm Straw",
+    defaultTool: "Steel 3mm Straw",
     instructions:
       "Sing a simple triad through the straw. Example: C-E-G-C, then C-G-E-C. Use one smooth breath. Repeat 6 times, starting slightly higher each time. Focus on precision and smoothness.",
     requiresPianoDefault: true,
@@ -155,7 +155,7 @@ export const exerciseLibrary: ExerciseDefinition[] = [
   {
     id: "two-notes",
     title: "2 Notes",
-    defaultTool: "Metal 3mm or Silicone 5mm Straw",
+    defaultTool: "Steel 3mm or Silicone 5mm Straw",
     instructions:
       "Choose one lower note and one clearly higher note. Move between them: low-high-low-high. Keep both notes stable and clean. Make the jump precise, not forced.",
     requiresPianoDefault: true,

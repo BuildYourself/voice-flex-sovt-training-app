@@ -45,7 +45,7 @@ function kitStep(kit: VoiceFlexKit, caps?: CapColours): TrainingOnboardingStep {
   const base = {
     id: "your-kit",
     label: "Your kit",
-    callout: "Pinch your nose while you hum. If the sound doesn't change, your seal is good and all the air is going through the tool.",
+    callout: "Seal test: pinch your nose while you hum. If the sound doesn't change, your seal is good and all the air is going through the tool.",
     visualKind: kit === "go" ? ("go" as const) : ("pro" as const),
     visualTitle: profile.name,
     visualSubtitle: "Start light, go stronger when it feels easy",
@@ -54,12 +54,12 @@ function kitStep(kit: VoiceFlexKit, caps?: CapColours): TrainingOnboardingStep {
   if (kit === "pro_classic") {
     return {
       ...base,
-      title: "Your straw set",
+      title: "Your straws and water bottle",
       body: "Your kit has straws in different widths. The narrower the straw, the more it holds the air back.",
       bullets: [
-        "10 mm silicone straw: for bubbling in water",
-        "5 mm straws (metal, silicone or bamboo): light, start here",
-        "3 mm metal straw: stronger, once 5 mm feels easy",
+        "10 mm silicone straw in the water bottle: for bubbling",
+        "5 mm straws (steel, silicone or bamboo): light, start here",
+        "3 mm steel straw: stronger, once 5 mm feels easy",
         "Seal your lips softly around the straw",
       ],
       imageSrc: "/images/exercises/setup-straw.webp",
@@ -71,12 +71,12 @@ function kitStep(kit: VoiceFlexKit, caps?: CapColours): TrainingOnboardingStep {
     const cap = (name: string) => name.charAt(0).toUpperCase() + name.slice(1);
     return {
       ...base,
-      title: kit === "pro" ? "Your straws, caps and water cup" : "Your straws and caps",
-      body: "The caps go on the end of the metal straw. Each one has a smaller hole, so it holds the air back a bit more.",
+      title: kit === "pro" ? "Your straws, caps and water bottle" : "Your straws and caps",
+      body: "The caps go on the end of the steel straw. Each one has a smaller hole, so it holds the air back a bit more.",
       bullets: [
         "No cap: the lightest",
         `${cap(names.light)} cap: light. ${cap(names.medium)} cap: medium. ${cap(names.strong)} cap: strong`,
-        ...(kit === "pro" ? ["Thick silicone straw in the water cup: for bubbling"] : []),
+        ...(kit === "pro" ? ["Thick silicone straw in the water bottle: for bubbling"] : []),
         `Start with no cap or the ${names.light} cap`,
       ],
       imageSrc: `/images/exercises/${profile.capColours === "bright" ? "setup-cap-bright" : "setup-cap"}.webp`,
