@@ -7,7 +7,7 @@ import type { VoiceFlexProduct } from "@/lib/training-product";
  * namespace. The kit decides the wording: which straw, cap or trainer to use.
  *
  * - pro_classic: original Voice Flex Pro straw set (B0FZVBL3JX)
- * - pro:         Voice Flex Pro caps set with water cup (B0HFKM5D8V, B0HFKJDKCV)
+ * - pro:         Voice Flex Pro caps set with water bottle (B0HFKM5D8V, B0HFKJDKCV)
  * - core:        Voice Flex Core, caps without water (B0HFRD6FF4, B0HFRJBX5L)
  * - go:          Voice Flex GO slider trainer (B0HDZRZL8B, B0HDZCGCTG, B0H299R3KN)
  *
@@ -71,10 +71,10 @@ export const KIT_PROFILES: Record<VoiceFlexKit, KitProfile> = {
     kit: "pro_classic",
     productType: "pro",
     name: "Voice Flex Pro - straw set",
-    contents: "5 mm straws (metal, silicone, bamboo), a 3 mm metal straw and a 10 mm silicone bubbling straw",
+    contents: "5 mm straws (metal, silicone, bamboo), a 3 mm metal straw, a 10 mm silicone bubbling straw and a water bottle",
     hasWater: true,
-    waterTool: "10 mm silicone straw + water",
-    waterSetup: "Put the 10 mm silicone straw in a glass or bottle of water, about 2 cm under the surface.",
+    waterTool: "10 mm silicone straw + water bottle",
+    waterSetup: "Fill the water bottle about halfway and put the 10 mm silicone straw in, about 2 cm under the surface.",
     resistanceTool: {
       lightest: "5 mm straw (metal, silicone or bamboo)",
       light: "5 mm straw (metal, silicone or bamboo)",
@@ -89,11 +89,11 @@ export const KIT_PROFILES: Record<VoiceFlexKit, KitProfile> = {
     kit: "pro",
     productType: "pro",
     name: "Voice Flex Pro - caps set",
-    contents: "metal, bamboo and silicone straws, white, grey and black caps, and a water cup",
+    contents: "metal, bamboo and silicone straws, white, grey and black caps, and a water bottle",
     capColours: "mono",
     hasWater: true,
-    waterTool: "Thick silicone straw + water cup",
-    waterSetup: "Fill the water cup about halfway and put the thick silicone straw in, about 2 cm under the surface.",
+    waterTool: "Thick silicone straw + water bottle",
+    waterSetup: "Fill the water bottle about halfway and put the thick silicone straw in, about 2 cm under the surface.",
     resistanceTool: CAP_LADDER,
     sealTip: "Seal your lips softly around the straw so no air escapes.",
     toolNoun: "the straw",

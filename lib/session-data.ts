@@ -20,7 +20,7 @@ export const voiceFlexProSession = {
       title: "Easy Bubbles",
       durationSeconds: 60,
       displayDuration: "1 min",
-      tool: "Yellow 10mm Straw + Water Cup",
+      tool: "Yellow 10mm Straw + Water Bottle",
       instruction:
         "Place the yellow 10mm straw into the water. Seal your lips gently around the straw. Blow softly and create small, steady bubbles. Keep your shoulders, jaw, tongue, and throat relaxed.",
       howItShouldFeel: ["Light resistance", "Steady bubbles", "No throat pressure", "No pushing"],
@@ -31,7 +31,7 @@ export const voiceFlexProSession = {
       title: "Soft “mmm”",
       durationSeconds: 60,
       displayDuration: "1 min",
-      tool: "Yellow 10mm Straw + Water Cup",
+      tool: "Yellow 10mm Straw + Water Bottle",
       instruction:
         "Keep the yellow 10mm straw in the water. Start with small, steady bubbles, then add a soft ‘mmm’ sound through the straw. Keep everything gentle and relaxed.",
       howItShouldFeel: ["Gentle vibration", "Relaxed throat", "Stable bubbling", "Voice turns on without effort"],

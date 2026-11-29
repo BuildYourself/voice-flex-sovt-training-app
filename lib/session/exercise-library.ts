@@ -36,7 +36,7 @@ export const exerciseLibrary: ExerciseDefinition[] = [
   {
     id: "easy-bubbles",
     title: "Easy Bubbles",
-    defaultTool: "Yellow 10mm Straw + Water Cup",
+    defaultTool: "Yellow 10mm Straw + Water Bottle",
     instructions:
       "Place the yellow 10mm straw into the water. Seal your lips gently around the straw. Blow softly and create small, steady bubbles. Keep your shoulders, jaw, tongue, and throat relaxed.",
     requiresPianoDefault: false,
@@ -48,7 +48,7 @@ export const exerciseLibrary: ExerciseDefinition[] = [
         title: "Step 1 - Set up",
         text: "Fill the bottle to about 40%. Keep the straw tip 1-2 cm above the bottom.",
         image: "/images/session/easy-bubbles-step-1.png",
-        points: ["Fill cup halfway", "Place straw 1-2 cm below the water", "Sit tall, relax shoulders"]
+        points: ["Fill bottle halfway", "Place straw 1-2 cm below the water", "Sit tall, relax shoulders"]
       },
       {
         id: "step-2",
@@ -71,7 +71,7 @@ export const exerciseLibrary: ExerciseDefinition[] = [
   {
     id: "soft-mmm",
     title: "Soft \"mmm\"",
-    defaultTool: "Yellow 10mm Straw + Water Cup",
+    defaultTool: "Yellow 10mm Straw + Water Bottle",
     instructions:
       "Keep the yellow 10mm straw in the water. Start with small, steady bubbles, then add a soft \"mmm\" sound through the straw. Keep everything gentle and relaxed.",
     requiresPianoDefault: false,
@@ -83,7 +83,7 @@ export const exerciseLibrary: ExerciseDefinition[] = [
         title: "Step 1 - Set up",
         text: "Fill the bottle to about 40%. Keep the straw tip 1-2 cm above the bottom.",
         image: "/images/session/easy-bubbles-step-1.png",
-        points: ["Fill cup halfway", "Place straw 1-2 cm below the water", "Sit tall, relax shoulders"]
+        points: ["Fill bottle halfway", "Place straw 1-2 cm below the water", "Sit tall, relax shoulders"]
       },
       {
         id: "step-2",

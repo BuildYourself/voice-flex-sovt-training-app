@@ -40,14 +40,14 @@ export interface ExerciseDefinition {
 function waterDemo(kit: KitProfile): TrainingDemoStep[] | undefined {
   if (!kit.hasWater) return undefined;
   // The original drawings show the straw set's bottle and yellow straw. The
-  // caps set gets its own water cup drawing.
+  // caps set gets its own water bottle drawing.
   const withImages = kit.kit === "pro_classic";
   return [
     {
       title: "Step 1",
       subtitle: "Set up",
       imageSrc: withImages ? "/images/session/easy-bubbles-step-1.png" : `${IMG}/water-cup.webp`,
-      bullets: [kit.kit === "pro" ? "Fill the water cup about halfway" : "Fill a glass or bottle about halfway", "Straw about 2 cm under the water", "Sit tall, shoulders relaxed"],
+      bullets: ["Fill the water bottle about halfway", "Straw about 2 cm under the water", "Sit tall, shoulders relaxed"],
     },
     {
       title: "Step 2",
