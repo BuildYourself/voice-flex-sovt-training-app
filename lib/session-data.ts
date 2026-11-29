@@ -42,9 +42,9 @@ export const voiceFlexProSession = {
       title: "Siren",
       durationSeconds: 120,
       displayDuration: "2 min",
-      tool: "Metal 3mm Straw",
+      tool: "Steel 3mm Straw",
       instruction:
-        "Switch to the thinner 3mm metal straw. Perform wide, controlled sirens through your vocal range, from your lowest comfortable note to your highest comfortable note and back. Focus on smooth transitions between registers.",
+        "Switch to the thinner 3mm steel straw. Perform wide, controlled sirens through your vocal range, from your lowest comfortable note to your highest comfortable note and back. Focus on smooth transitions between registers.",
       howItShouldFeel: ["Smooth glide", "No break or flip", "No throat squeeze", "Easy movement from low to high and back"],
       commonMistakes: ["Jumping too fast", "Forcing high notes", "Letting the voice crack hard", "Pushing extra air at the top"]
     },
@@ -53,7 +53,7 @@ export const voiceFlexProSession = {
       title: "5 Notes",
       durationSeconds: 120,
       displayDuration: "2 min",
-      tool: "Metal 3mm Straw",
+      tool: "Steel 3mm Straw",
       instruction:
         "Sing five neighboring notes through the straw. Example: C-D-E-F-G, then G-F-E-D-C. Keep every note clean and even. Repeat from slightly different starting pitches.",
       howItShouldFeel: ["Precise but relaxed", "Even airflow", "Clean note changes", "No jaw or tongue tension"],
@@ -64,7 +64,7 @@ export const voiceFlexProSession = {
       title: "Arpeggio",
       durationSeconds: 120,
       displayDuration: "2 min",
-      tool: "Metal 3mm Straw",
+      tool: "Steel 3mm Straw",
       instruction:
         "Sing a simple triad through the straw. Example: C-E-G-C, then C-G-E-C. Use one smooth breath. Repeat 6 times, starting slightly higher each time. Focus on precision and smoothness.",
       howItShouldFeel: ["Light and accurate", "Connected notes", "No strain at the top", "Stable breath"],
@@ -75,7 +75,7 @@ export const voiceFlexProSession = {
       title: "2 Notes",
       durationSeconds: 90,
       displayDuration: "1.5 min",
-      tool: "Metal 3mm or Silicone 5mm Straw",
+      tool: "Steel 3mm or Silicone 5mm Straw",
       instruction:
         "Choose one lower note and one clearly higher note. Move between them: low-high-low-high. Keep both notes stable and clean. Make the jump precise, not forced.",
       howItShouldFeel: ["Clear contrast between notes", "Easy jump", "No throat grab", "Air stays steady"],

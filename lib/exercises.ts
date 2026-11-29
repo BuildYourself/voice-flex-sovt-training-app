@@ -5,7 +5,7 @@ import type { TrainingDemoStep } from "@/lib/training-sessions";
 /**
  * The exercise library. Each exercise is written once and gets its tool
  * wording from the buyer's kit (see lib/kits.ts), so a Core buyer reads
- * "Metal straw + grey cap" and a GO buyer reads "Voice Flex GO".
+ * "Steel straw + grey cap" and a GO buyer reads "Voice Flex GO".
  *
  * Skill areas feed the Training Balance bars on the milestones page.
  */
@@ -115,9 +115,9 @@ function shapeStep(pattern: string, bullets: string[]): TrainingDemoStep {
 function sealStep(kit: KitProfile): TrainingDemoStep {
   return {
     title: "Step 3",
-    subtitle: "Check your seal",
+    subtitle: "Seal test",
     imageSrc: `${IMG}/${kit.kit === "go" ? "seal-check-go" : "seal-check-straw"}.webp`,
-    bullets: ["Pinch your nose while you hum", "Sound stays the same = good seal", "Soft to medium volume"],
+    bullets: ["Seal test: pinch your nose while you hum", "Sound stays the same = good seal", "Soft to medium volume"],
   };
 }
 

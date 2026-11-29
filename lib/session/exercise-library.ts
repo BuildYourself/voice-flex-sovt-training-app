@@ -106,9 +106,9 @@ export const exerciseLibrary: ExerciseDefinition[] = [
   {
     id: "siren",
     title: "Siren",
-    defaultTool: "Metal 3mm Straw",
+    defaultTool: "Steel 3mm Straw",
     instructions:
-      "Switch to the thinner 3mm metal straw. Perform wide, controlled sirens through your vocal range, from your lowest comfortable note to your highest comfortable note and back. Focus on smooth transitions between registers.",
+      "Switch to the thinner 3mm steel straw. Perform wide, controlled sirens through your vocal range, from your lowest comfortable note to your highest comfortable note and back. Focus on smooth transitions between registers.",
     requiresPianoDefault: false,
     demoMode: "audio-demo",
     demoAudioUrl: sirenDemo,
@@ -118,7 +118,7 @@ export const exerciseLibrary: ExerciseDefinition[] = [
   {
     id: "waves",
     title: "Waves",
-    defaultTool: "Metal 3mm Straw",
+    defaultTool: "Steel 3mm Straw",
     instructions: "Move smoothly through your comfortable range in wave-like patterns. Keep tone connected and airflow steady.",
     requiresPianoDefault: false,
     demoMode: "audio-demo",
@@ -129,7 +129,7 @@ export const exerciseLibrary: ExerciseDefinition[] = [
   {
     id: "five-notes",
     title: "5 Notes",
-    defaultTool: "Metal 3mm Straw",
+    defaultTool: "Steel 3mm Straw",
     instructions:
       "Sing five neighboring notes through the straw. Example: C-D-E-F-G, then G-F-E-D-C. Keep every note clean and even. Repeat from slightly different starting pitches.",
     requiresPianoDefault: true,
@@ -142,7 +142,7 @@ export const exerciseLibrary: ExerciseDefinition[] = [
   {
     id: "arpeggio",
     title: "Arpeggio",
-    defaultTool: "Metal 3mm Straw",
+    defaultTool: "Steel 3mm Straw",
     instructions:
       "Sing a simple triad through the straw. Example: C-E-G-C, then C-G-E-C. Use one smooth breath. Repeat 6 times, starting slightly higher each time. Focus on precision and smoothness.",
     requiresPianoDefault: true,
@@ -155,7 +155,7 @@ export const exerciseLibrary: ExerciseDefinition[] = [
   {
     id: "two-notes",
     title: "2 Notes",
-    defaultTool: "Metal 3mm or Silicone 5mm Straw",
+    defaultTool: "Steel 3mm or Silicone 5mm Straw",
     instructions:
       "Choose one lower note and one clearly higher note. Move between them: low-high-low-high. Keep both notes stable and clean. Make the jump precise, not forced.",
     requiresPianoDefault: true,

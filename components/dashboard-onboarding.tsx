@@ -304,8 +304,8 @@ function StepFourContent({ onContinue }: { onContinue: () => void }) {
   const strawOptions = [
     { title: "Bamboo", label: "easy start", image: "/assets/onboarding/straw-bamboo.png", selected: true },
     { title: "Silicone", label: "soft feel", image: "/assets/onboarding/straw-silicone-blue.png", selected: false },
-    { title: "Metal 6 mm", label: "medium resistance", image: "/assets/onboarding/straw-metal-6mm.png", selected: false },
-    { title: "Metal 3 mm", label: "higher resistance", image: "/assets/onboarding/straw-metal-3mm.png", selected: false }
+    { title: "Steel 6 mm", label: "medium resistance", image: "/assets/onboarding/straw-metal-6mm.png", selected: false },
+    { title: "Steel 3 mm", label: "higher resistance", image: "/assets/onboarding/straw-metal-3mm.png", selected: false }
   ];
 
   return (
@@ -589,7 +589,7 @@ function StepSixContent({ onBack }: { onBack: () => void }) {
 
             <div>
               <div className="flex h-56 items-end justify-center gap-4">
-                <img src="/assets/onboarding/straw-metal-6mm.png" alt="Voice Flex PRO metal straw" className="h-48 w-auto object-contain drop-shadow-lg" />
+                <img src="/assets/onboarding/straw-metal-6mm.png" alt="Voice Flex PRO steel straw" className="h-48 w-auto object-contain drop-shadow-lg" />
                 <img src="/assets/onboarding/straw-bamboo.png" alt="Voice Flex PRO bamboo straw" className="h-44 w-auto object-contain drop-shadow-lg" />
                 <img src="/assets/onboarding/straw-metal-3mm.png" alt="Voice Flex PRO 3 mm straw" className="h-48 w-auto object-contain drop-shadow-lg" />
                 <img src="/assets/onboarding/straw-silicone-blue.png" alt="Voice Flex PRO silicone straw" className="h-44 w-auto object-contain drop-shadow-lg" />
